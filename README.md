@@ -2,33 +2,4 @@
 
 #### Licenciado em Computação, me considero um Solucionador de Problemas (Problem Solver). 
 
-#### As áreas que possuo maior interesse são: Testes de Software, Qualidade de Software e Cibersegurança. Aqui você encontrará projetos majoritariamente relacionados a essas áreas!
-
-#### Além disso, atuei profissionalmente durante 3 anos na área de Desenvolvimento de Software, boa parte do tempo como Analista Desenvolvedor, focado na área de Desenvolvimento Front-End Web/Mobile.
-
-<br/>
-
-<div>
-  <h2>Principais Tecnologias e Softwares</h2>
-  
-  <table border="0" style="border: none; border-collapse: collapse;">
-  <tr>
-    <td align="center" style="border: none; padding: 15px 20px;" width="120">
-        <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg"  width="40" height="40" />
-        <br /><sub><b>Playwright</b></sub>
-    </td>
-    <td align="center" style="border: none; padding: 15px 20px;" width="120">
-      <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg"  width="40" height="40" />
-      <br /><sub><b>Kali Linux</b></sub>
-    </td>
-     <td align="center" style="border: none; padding: 15px 20px;" width="120">
-        <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="40" height="40" />
-        <br /><sub><b>Dart</b></sub>
-    </td>
-     <td align="center" style="border: none; padding: 15px 20px;" width="120">
-        <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40"  />
-        <br /><sub><b>TypeScript</b></sub>
-    </td>
-  </tr>
-</table>
-</div>
+#### As áreas que possuo maior interesse atualmente são: Cibersegurança (foco em Detection Engineering), Observabilidade e Qualidade de Software. Aqui você encontrará projetos majoritariamente relacionados a essas áreas!
